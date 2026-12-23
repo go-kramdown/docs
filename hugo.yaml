@@ -112,7 +112,6 @@ params:
   toc:
     displayTags: true
   page:
-    width: normal
     displayDescription: true
     # "Created on ... by ... / Modified on ... by ..." at the foot of each page:
     # creation from data/pagehistory.json (the CI writes it with the theme's
