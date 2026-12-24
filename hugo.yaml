@@ -119,4 +119,4 @@ params:
     history: true
   editURL:
     enable: true
-    base: "https://github.com/go-kramdown/docs/edit/main/content/en"
+    base: "https://github.com/go-kramdown/docs/edit/main/content"
